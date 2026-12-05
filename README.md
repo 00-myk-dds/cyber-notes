@@ -52,9 +52,9 @@
 **Resources:** TryHackMe Pre Security, Section 6 How The Web Works: DNS in Detail · HTTP in Detail · nslookup
 
 ## Daily log
-- **Learned:** 
-- **Confused:** 
-- **Term:** 
+- **Learned:** Cookies
+- **Confused:** On how DNS is working
+- **Term:** DNS and HTTP
 
 ## DNS
 DNS turns names (example.com) into IP addresses, like a phone book.
@@ -85,8 +85,8 @@ DNS turns names (example.com) into IP addresses, like a phone book.
 | Domain | A (IP addresses) | MX (mail servers) | NS (name servers) |
 |---|---|---|---|
 | example.com | 2 IPs (Cloudflare) | Null MX: no email accepted | Cloudflare |
-| google.com | | | Google's own (ns1.google.com…) |
-| ______ | | | |
+| google.com | 6 IPs | smtp.google.com | Google's own (ns1.google.com…) |
+| bdebooks.com | 3 IPs | route1.mx.cloudflare.net | desi.ns.cloudflare.com |
 
 ## My answers
 1. **More than one A record:** to share the load across different servers, and as a backup if one fails.
